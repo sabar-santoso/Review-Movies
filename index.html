@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Review Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Movie Review Website</h1>
+        <p>Temukan Film Favoritmu dan Bagikan Pendapatmu!</p>
+    </header>
+    <main>
+        <section class="slideshow-container" aria-label="Pilihan Film">
+            <div class="slide active">
+                <img src="images/LOTR.jfif" alt="Lord of The Rings">
+                <div class="slide-caption">
+                    <h2>THE LORD OF THE RINGS</h2>
+                    <p>Choose a movie and leave your rating.</p>
+                </div>
+                <div class="ratings-wrapper">
+                    <div class="ratings" data-productid="10" aria-label="Rating Film Pertama">
+
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/shawshank.jfif" alt="The Shawshank Redemption">
+                <div class="slide-caption">
+                    <h2>THE SHAWSHANK REDEMPTION</h2>
+                    <p>Choose a movie and leave your rating.</p>
+                </div>
+                <div class="ratings-wrapper">
+                    <div class="ratings" data-productid="10" aria-label="Rating Film Kedua">
+
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/the dark knight.jfif" alt="The Dark Knight">
+                <div class="slide-caption">
+                    <h2>THE DARK KNIGHT</h2>
+                    <p>Choose a movie and leave your rating.</p>
+                </div>
+                <div class="ratings-wrapper">
+                    <div class="ratings" data-productid="10" aria-label="Rating Film Ketiga">
+
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="images/the god father.jfif" alt="The God Father">
+                <div class="slide-caption">
+                    <h2>THE GOD FATHER</h2>
+                    <p>Choose a movie and leave your rating.</p>
+                </div>
+                <div class="ratings-wrapper">
+                    <div class="ratings" data-productid="10" aria-label="Rating Film Keempat">
+
+                    </div>
+                </div>
+            </div>
+            <button class="prev-btn" type="button" aria-label="Film Sebelumnya">&#10094;</button>
+            <button class="next-btn" type="button" aria-label="Film Selanjutnya">&#10095;</button>
+            <div class="slide-dots"  aria-label="Pilih Slide"></div>
+        </section>
+        <section class="reviews-section" id="topreviews">
+            <h2>Top Reviews</h2>
+            <div class="reviews-list">
+                <article class="review-card">
+                    <p class="empty-review">
+                        Belum ada review. Jadilah yang pertama memberikan ulasan.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="upload-section"> 
+            <h2 id="uploadtitle">Upload your Reviews</h2>
+            <form id="upload-form">
+                <label for="image">Choose an Image:</label>
+                <input type="file" id="image" name="image" accept="image/*" required>
+                <label for="content">Your review::</label>
+                <textarea id="content" name="content" rows="5" 
+                placeholder="Tulis ulasan film di sini..." required></textarea>
+                <button id="upload-button" type="submit">Upload and Append</button>
+            </form>
+        </section>
+        
+    </main>
+    <footer>
+        <p>Movie Review Website</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
